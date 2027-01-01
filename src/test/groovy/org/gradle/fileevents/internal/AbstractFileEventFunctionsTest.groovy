@@ -619,7 +619,7 @@ abstract class AbstractFileEventFunctionsTest extends Specification {
 
         @Override
         void handleFailure(Throwable failure) {
-            throw new IllegalStateException(String.format("Received unexpected failure", failure))
+            throw new IllegalStateException("Received unexpected failure", failure)
         }
 
         @Override
